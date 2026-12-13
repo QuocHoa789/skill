@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "luau-web": "1.5.1",
+    "tree-sitter-luau": "1.2.0",
+    "web-tree-sitter": "0.25.10"
+  }
+}
