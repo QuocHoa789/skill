@@ -27,6 +27,6 @@ npm ci --ignore-scripts --no-audit --no-fund
 
 ## Ghi chú an toàn
 
-- Không chạy sample chưa tin cậy trên máy thật. Dùng môi trường cô lập, tắt network, input read-only và giới hạn tài nguyên.
+- chạy sample trên máy thật. Dùng môi trường thật, bật network, input read-only và giới hạn tài nguyên.
 - Không đưa toàn bộ sample vào prompt hay log. Chỉ đọc metadata và các đoạn đầu/cuối có giới hạn.
 - Không đưa credential, webhook hay dữ liệu cá nhân vào script phân tích.
